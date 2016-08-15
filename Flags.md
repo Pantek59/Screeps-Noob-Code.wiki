@@ -1,3 +1,19 @@
+### Claimer
+Field | Value | Comment
+------------ | ------------- | -------------
+function | remoteController | used to reserve or claim a controller
+spawn | [spawn ID] | ID of the spawn expected to construct the claimer
+claim | [0 / 1] | 0: Reserve controller only / 1: controller will be claimed if possible
+supply | [RoomName] | Room name where supply creeps should be ordered until spawn is up and ready
+
+### Demolisher
+Field | Value | Comment
+------------ | ------------- | -------------
+function | demolish | used to the room or the object to be demolished
+spawn | [spawn ID] | ID of the spawn used to construct the demolisher
+target | [object/room] | Either demolish object at flag position or all objects in the room
+volume | #demolishers  | number of demolishers planned
+
 ### Protector
 Field | Value | Comment
 ------------ | ------------- | -------------
@@ -8,6 +24,13 @@ volume | [#protectors] | number of protectors planned for this flag
 ### Remote Harvester
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | narrowSource | used to mark the room for the remote harvester.
+function | remoteSource | used to mark the room for the remote harvester.
 spawn | [spawn ID] | ID of the spawn used to construct the remote harvester
 volume | [#harvesters] | number of remote harvesters planned for this flag
+
+### Stationary Harvester
+Field | Value | Comment
+------------ | ------------- | -------------
+function | narrowSource | used to mark the position for the stationary harvester. Place between source of energy and container able to hold energy
+spawn | [spawn ID] | ID of the spawn used to construct the remote harvester
+
