@@ -1,7 +1,7 @@
 ### Claimer
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | remoteController | used to reserve or claim a controller
+function | remoteController | used to reserve or claim a controller (place on controller)
 spawn | [spawn ID] | ID of the spawn expected to construct the claimer
 claim | [0 / 1] | 0: Reserve controller only / 1: controller will be claimed if possible
 supply | [RoomName] | Room name where supply creeps should be ordered until spawn is up and ready
@@ -9,7 +9,7 @@ supply | [RoomName] | Room name where supply creeps should be ordered until spaw
 ### Demolisher
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | demolish | used to the room or the object to be demolished
+function | demolish | used to dismantle all object of the room or the object the flag is placed on
 spawn | [spawn ID] | ID of the spawn used to construct the demolisher
 target | [object/room] | Either demolish object at flag position or all objects in the room
 volume | #demolishers  | number of demolishers planned
