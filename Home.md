@@ -1,5 +1,3 @@
 # Controlling elements
-## Flags
-
-
+##[Flags](Flags)
 ## Memory Entries
