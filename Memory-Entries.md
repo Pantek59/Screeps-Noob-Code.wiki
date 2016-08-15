@@ -3,7 +3,7 @@ Field | Value | Comment
 ------------ | ------------- | -------------
 hostiles | READ ONLY | # of hostiles units in room (already checked against allies array)
 terminalEnergyCost | READ ONLY | # of energy necessary for pending terminal transfer
-terminalTransfer | [Terminal Transfer Order] | Format: ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer
+terminalTransfer | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer`
 
 ### Spawn
 Field | Value | Comment
