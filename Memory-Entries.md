@@ -2,11 +2,11 @@
 Field | Value | Comment
 ------------ | ------------- | -------------
 hostiles | READ ONLY | # of hostiles units in room (already checked against allies array)
-roomArrayContainers | READ ONLY | array with IDs of containers in the room
-roomArrayMinerals | READ ONLY | array with IDs of mineral sources in the room
-roomArraySources | READ ONLY | array with IDs of energy sources in the room
-roomArraySpawns | READ ONLY | array with IDs of energy sources in the room
-terminalEnergyCost | READ ONLY | # of energy necessary for pending terminal transfer
+_roomArrayContainers_ | READ ONLY | array with IDs of containers in the room
+_roomArrayMinerals_ | READ ONLY | array with IDs of mineral sources in the room
+_roomArraySources_ | READ ONLY | array with IDs of energy sources in the room
+_roomArraySpawns_ | READ ONLY | array with IDs of energy sources in the room
+_terminalEnergyCost_ | READ ONLY | # of energy necessary for pending terminal transfer
 terminalTransfer | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer`
 
 ### Spawn
