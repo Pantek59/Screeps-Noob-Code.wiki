@@ -33,4 +33,4 @@ Field | Value | Comment
 ------------ | ------------- | -------------
 function | narrowSource | used to mark the position for the stationary harvester. Place between source of energy and container able to hold energy
 spawn | [spawn ID] | ID of the spawn used to construct the stationary harvester
-
+volume | [#harvesters] | number of stationary harvesters planned for this flag (in almost all cases that is 1).
