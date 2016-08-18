@@ -32,5 +32,5 @@ volume | [#harvesters] | number of remote harvesters planned for this flag
 Field | Value | Comment
 ------------ | ------------- | -------------
 function | narrowSource | used to mark the position for the stationary harvester. Place between source of energy and container able to hold energy
-spawn | [spawn ID] | ID of the spawn used to construct the remote harvester
+spawn | [spawn ID] | ID of the spawn used to construct the stationary harvester
 
