@@ -1,3 +1,3 @@
-# Vieweing and controlling elements
+# Viewing and controlling elements
 ##[Flags](Flags)
 ## [Memory Entries](Memory-Entries)
