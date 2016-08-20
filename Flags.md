@@ -15,7 +15,7 @@ target | [object/room] | Either demolish object at flag position or all objects 
 volume | #demolishers  | number of demolishers planned
 
 ### Panic Flag (automatically set)
-This flag is automatically set by remote Harvesters if attacked in a remote room. It will trigger the spawning of a protector and consequently the defense of the room.
+This flag is automatically set by remote Harvesters if attacked in a remote room and automatically removed as soon as the danger is over. It triggers the spawning of a protector and consequently the defense of the room.
 
 Field | Value | Comment
 ------------ | ------------- | -------------
