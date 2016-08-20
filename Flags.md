@@ -14,6 +14,15 @@ spawn | [spawn ID] | ID of the spawn used to construct the demolisher
 target | [object/room] | Either demolish object at flag position or all objects in the room
 volume | #demolishers  | number of demolishers planned
 
+### Panic Flag (automatically set)
+This flag is automatically set by remote Harvesters if attacked in a remote room. It will trigger the spawning of a protector and consequently the defense of the room.
+
+Field | Value | Comment
+------------ | ------------- | -------------
+function | protector | used to spawn and send a protector creep to the greater area the marked position
+spawn | [spawn ID] | ID of the spawn used to construct the protector
+volume | [#protectors] | number of protectors planned for this flag
+
 ### Protector
 Field | Value | Comment
 ------------ | ------------- | -------------
