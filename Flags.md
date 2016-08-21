@@ -1,17 +1,17 @@
 ### Claimer
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | remoteController | used to reserve or claim a controller (place where spawn should be automatically built as soon as room is claimed)
+function | `remoteController` | used to reserve or claim a controller (place where spawn should be automatically built as soon as room is claimed)
 spawn | [spawn ID] | ID of the spawn expected to construct the claimer
-claim | [0 / 1] | 0: Reserve controller only / 1: controller will be claimed if possible
-supply | [RoomName] | Room name where supply creeps should be ordered until spawn is up and ready
+claim | `0` / `1` | `0`: Reserve controller only / `1`: controller will be claimed if possible
+supply | [RoomName] | Room name where supply creeps should be ordered until spawn is up and ready, e.g. `W17S44`
 
 ### Demolisher
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | demolish | used to dismantle all object of the room or the object the flag is placed on
+function | `demolish `| used to dismantle all object of the room or the object the flag is placed on
 spawn | [spawn ID] | ID of the spawn used to construct the demolisher
-target | [object/room] | Either demolish object at flag position or all objects in the room
+target | `object` / `room` | Either demolish object at flag position or all objects in the room
 volume | #demolishers  | number of demolishers planned
 
 ### Panic Flag (automatically set)
@@ -19,27 +19,27 @@ This flag is automatically set by remote Harvesters if attacked in a remote room
 
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | protector | used to spawn and send a protector creep to the greater area the marked position
+function | `protector` | used to spawn and send a protector creep to the greater area the marked position
 spawn | [spawn ID] | ID of the spawn used to construct the protector
 volume | [#protectors] | number of protectors planned for this flag
 
 ### Protector
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | protector | used to spawn and send a protector creep to the greater area the marked position
+function | `protector `| used to spawn and send a protector creep to the greater area the marked position
 spawn | [spawn ID] | ID of the spawn used to construct the protector
 volume | [#protectors] | number of protectors planned for this flag
    
 ### Remote Harvester
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | remoteSource | used to mark the room for the remote harvester.
+function | `remoteSource `| used to mark the room for the remote harvester.
 spawn | [spawn ID] | ID of the spawn used to construct the remote harvester
 volume | [#harvesters] | number of remote harvesters planned for this flag
 
 ### Stationary Harvester
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | narrowSource | used to mark the position for the stationary harvester. Place between source of energy and container able to hold energy
+function | `narrowSource `| used to mark the position for the stationary harvester. Place between source of energy and container able to hold energy
 spawn | [spawn ID] | ID of the spawn used to construct the stationary harvester
 volume | [#harvesters] | number of stationary harvesters planned for this flag (in almost all cases that is 1).
