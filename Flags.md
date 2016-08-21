@@ -1,7 +1,7 @@
 ### Claimer
 Field | Value | Comment
 ------------ | ------------- | -------------
-function | remoteController | used to reserve or claim a controller (place on controller)
+function | remoteController | used to reserve or claim a controller (place where spawn should be automatically built as soon as room is claimed)
 spawn | [spawn ID] | ID of the spawn expected to construct the claimer
 claim | [0 / 1] | 0: Reserve controller only / 1: controller will be claimed if possible
 supply | [RoomName] | Room name where supply creeps should be ordered until spawn is up and ready
