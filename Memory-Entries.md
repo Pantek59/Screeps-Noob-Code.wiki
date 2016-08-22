@@ -24,6 +24,6 @@ _lastSpawnAttempt_ | READ ONLY | Indicates which role the spawn last tried to sp
 _numberOfSources_ | READ ONLY | Contains the number of energy sources in this spawn's room (SHOULD BE MOVED TO ROOM)
 _roomMineralType_ | READ ONLY | If extractor built: contains the mineral type of this spawn's room (SHOULD BE MOVED TO ROOM)
 roomMineralLimit | # of units | # of mineral units that must be stored in storage before mining is stopped (SHOULD BE MOVED TO ROOM)
-spawnRole | [1 / x] | 1 = primary spawn in room / x = deactivated spawn / empty = slave or single spawn
+spawnRole | [1 / x] | 1 = primary spawn in room / x = deactivated spawn / empty = slave spawn or single spawn in room
 spawn2 | [Spawn ID] | ID of 2nd spawn in room (in master spawn memory only)
 spawn3 | [Spawn ID] | ID of 3rd spawn in room (in master spawn memory only)
