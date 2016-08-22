@@ -19,7 +19,8 @@ terminalTransfer | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COM
 ### Spawn
 Field | Value | Comment
 ------------ | ------------- | -------------
-_lastSpawnAttempt_ | READ ONLY | Indicates which role the spawn is spawning or will spawn next
+_lastSpawn_ | READ ONLY | Indicates which role the spawn is spawning has spawned last
+_lastSpawnAttempt_ | READ ONLY | Indicates which role the spawn last tried to spawn
 _numberOfSources_ | READ ONLY | Contains the number of energy sources in this spawn's room (SHOULD BE MOVED TO ROOM)
 _roomMineralType_ | READ ONLY | If extractor built: contains the mineral type of this spawn's room (SHOULD BE MOVED TO ROOM)
 roomMineralLimit | # of units | # of mineral units that must be stored in storage before mining is stopped (SHOULD BE MOVED TO ROOM)
