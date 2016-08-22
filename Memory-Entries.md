@@ -19,8 +19,10 @@ terminalTransfer | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COM
 ### Spawn
 Field | Value | Comment
 ------------ | ------------- | -------------
-_lastSpawnAttempt_ | READ ONLY | Indicates which role the spawner is spawning or will spawn next
-_numberOfSources_ | READ ONLY | Contains the number of energy sources in this spawner's room (SHOULD BE MOVED TO ROOM)
-_roomMineralType_ | READ ONLY | If extractor built: contains the mineral type of this spawner's room (SHOULD BE MOVED TO ROOM)
+_lastSpawnAttempt_ | READ ONLY | Indicates which role the spawn is spawning or will spawn next
+_numberOfSources_ | READ ONLY | Contains the number of energy sources in this spawn's room (SHOULD BE MOVED TO ROOM)
+_roomMineralType_ | READ ONLY | If extractor built: contains the mineral type of this spawn's room (SHOULD BE MOVED TO ROOM)
 roomMineralLimit | # of units | # of mineral units that must be stored in storage before mining is stopped (SHOULD BE MOVED TO ROOM)
-spawnRole | [0 / 1 / x] | 0 = secondary spawner in room / 1 = primary spawner in room / x = deactivate spawner
+spawnRole | [0 / 1 / x] | 1 = primary spawn in room / x = deactivated spawn / empty = slave spawn
+spawn2 | [Spawn ID] | ID of 2nd spawn in room (in master spawn memory only)
+spawn3 | [Spawn ID] | ID of 3rd spawn in room (in master spawn memory only)
