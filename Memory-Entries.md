@@ -15,6 +15,7 @@ _roomArraySpawns_ | READ ONLY | array with IDs of energy sources in the room
 _roomArrayTowers_ | READ ONLY | array with IDs of energy sources in the room
 _terminalEnergyCost_ | READ ONLY | # of energy necessary for pending terminal transfer
 terminalTransfer | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer`
+linksEmpty | [LINK ID] | An array of IDs of links which should be kept empty. The links referenced here will try to get rid of all of their energy and will not be filled by other links.
 
 ### Spawn
 Field | Value | Comment
