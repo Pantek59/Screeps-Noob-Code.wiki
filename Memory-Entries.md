@@ -2,7 +2,7 @@
 Field | Value | Comment
 ------------ | ------------- | -------------
 _hostiles_ | READ ONLY | # of hostiles units in room (already checked against allies array)
-_linksEmpty_ | [LINK ID] | An automatically created array of IDs of links which should be kept empty. The links referenced here will try to get rid of all of their energy and will not be filled by other links.
+_linksEmpty_ | [LINK ID] | An array of IDs of links which should be kept empty. The links referenced here will try to get rid of all of their energy and will not be filled by other links. The array is automatically created and prefilled with a dummy ID.
 _roomArrayConstructionSites_ | READ ONLY | array with IDs of construction sites in the room
 _roomArrayContainers_ | READ ONLY | array with IDs of containers in the room
 _roomArrayExtensions_ | READ ONLY | array with IDs of extensions in the room
