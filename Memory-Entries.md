@@ -2,6 +2,7 @@
 Field | Value | Comment
 ------------ | ------------- | -------------
 _hostiles_ | READ ONLY | # of hostiles units in room (already checked against allies array)
+_linksEmpty_ | [LINK ID] | An array of IDs of links which should be kept empty. The links referenced here will try to get rid of all of their energy and will not be filled by other links.
 _roomArrayConstructionSites_ | READ ONLY | array with IDs of construction sites in the room
 _roomArrayContainers_ | READ ONLY | array with IDs of containers in the room
 _roomArrayExtensions_ | READ ONLY | array with IDs of extensions in the room
@@ -14,8 +15,8 @@ _roomArraySources_ | READ ONLY | array with IDs of energy sources in the room
 _roomArraySpawns_ | READ ONLY | array with IDs of energy sources in the room
 _roomArrayTowers_ | READ ONLY | array with IDs of energy sources in the room
 _terminalEnergyCost_ | READ ONLY | # of energy necessary for pending terminal transfer
-terminalTransfer | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer`
-linksEmpty | [LINK ID] | An array of IDs of links which should be kept empty. The links referenced here will try to get rid of all of their energy and will not be filled by other links.
+_terminalTransfer_ | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer`
+_roomSecure_ | READ ONLY | Flag indicates that walls and ramparts are considered high enough for this room and no wallRepairer will be spawned until that changes.
 
 ### Spawn
 Field | Value | Comment
