@@ -14,6 +14,7 @@ _roomArrayRamparts_ | READ ONLY | array with IDs of ramparts in the room
 _roomArraySources_ | READ ONLY | array with IDs of energy sources in the room
 _roomArraySpawns_ | READ ONLY | array with IDs of energy sources in the room
 _roomArrayTowers_ | READ ONLY | array with IDs of energy sources in the room
+_roomMineralLimit_ | # of units | # of mineral units that must be stored in storage before mining is stopped
 _terminalEnergyCost_ | READ ONLY | # of energy necessary for pending terminal transfer
 _terminalTransfer_ | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer`
 _roomSecure_ | READ ONLY | Flag indicates that walls and ramparts are considered high enough for this room and no wallRepairer will be spawned until that changes.
@@ -25,7 +26,6 @@ _lastSpawn_ | READ ONLY | Indicates which role the spawn is spawning has spawned
 _lastSpawnAttempt_ | READ ONLY | Indicates which role the spawn last tried to spawn
 _numberOfSources_ | READ ONLY | Contains the number of energy sources in this spawn's room (SHOULD BE MOVED TO ROOM)
 _roomMineralType_ | READ ONLY | If extractor built: contains the mineral type of this spawn's room (SHOULD BE MOVED TO ROOM)
-roomMineralLimit | # of units | # of mineral units that must be stored in storage before mining is stopped (SHOULD BE MOVED TO ROOM)
 spawnRole | [1 / x] | 1 = primary spawn in room / x = deactivated spawn / empty = slave spawn or single spawn in room
 spawn2 | [Spawn ID] | ID of 2nd spawn in room (in master spawn memory only)
 spawn3 | [Spawn ID] | ID of 3rd spawn in room (in master spawn memory only)
