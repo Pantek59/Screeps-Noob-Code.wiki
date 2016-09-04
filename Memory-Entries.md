@@ -16,7 +16,7 @@ _roomArraySpawns_ | READ ONLY | array with IDs of energy sources in the room
 _roomArrayTowers_ | READ ONLY | array with IDs of energy sources in the room
 _roomMineralLimit_ | # of units | # of mineral units that must be stored in storage before mining is stopped
 _terminalEnergyCost_ | READ ONLY | # of energy necessary for pending terminal transfer
-_terminalTransfer_ | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer`
+_terminalTransfer_ | [Terminal Transfer Order] | Format: `ROOM:AMOUNT:RESOURCE:COMMENT e.g.: W21S38:100:Z:TestTransfer` (use 'energy' for RESOURCE_ENERGY)
 _roomSecure_ | READ ONLY | Flag indicates that walls and ramparts are considered high enough for this room and no wallRepairer will be spawned until that changes.
 
 ### Spawn
