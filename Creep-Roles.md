@@ -9,7 +9,7 @@ Demolisher creeps are spawned when a [Demolisher Flag](Flags#demolisher) has bee
 
 # Distributor
 A distributor creep is spawned if there is a room storage and if an active terminal transfer requires minerals or energy to be moved (see entry `terminalTransfer` in [Room Memory Entries](Memory-Entries#room)).  
-A distributor is also spawned if there is no active terminal transfer but energy or minerals are present in the terminal (e.g. from incoming transfers). In this case, the creep empties the terminal into the storage
+A distributor is also spawned if there is no active terminal transfer but energy or minerals are present in the terminal (e.g. from incoming transfers). In this case, the creep empties the terminal into the room storage.
 
 # Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
@@ -41,3 +41,6 @@ At RCL 3 and above a stationary harvester is spawned to harvest an energy source
 
 # Upgrader
 Creep spawned to upgrade a room's controller. It harvests energy on its own or collects it from nearby containers, links, or storages.
+
+# Wall Repairer
+This creeps looks for ramparts and walls and repairs them up to 5'000'000 hits. If a room has no walls or ramparts below 5'000'000 hits or not walls and ramparts at all, no wall repairer is spawned.
