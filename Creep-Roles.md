@@ -1,7 +1,7 @@
 # Claimer
 Creep used to reserve or claim controllers in remote rooms. see [Claimer Flag](Flags#claimer)
 
-## Harvester
+# Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
 * If all extensions and spawns are full and a storage exists, energy is still collected but stored in the room storage.
 * If all extensions and spawn are full and no room storage exists, all available containers are used to store the energy. When the containers are full, the harvesters pause.
@@ -14,8 +14,8 @@ The normal harvester creep you know and love.
 ### Energy-Transporter
 For every stationary harvester active in a room, a harvester is replace by a creep with more carry volume and no work parts: the energy transporter
 
-## Protector
+# Protector
 The protector creep is spawned to protect an owned room against present hostile creeps. Protectors are also spawned for protection if a [panic flag](Flags#panic-flag-automatically-set) is set by a remote harvester in a remote room.
 
-## Stationary Harvester
-At RCL 3 and above a stationary harvester is spawned to harvest an energy source and drop the energy in an adjacent container or link. 
+# Stationary Harvester
+At RCL 3 and above a stationary harvester is spawned to harvest an energy source and drop the energy in an adjacent container or link. see [Stationary Harvester Flag](Flags#stationary-harvester)
