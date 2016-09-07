@@ -1,0 +1,12 @@
+## Harvester
+* The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
+* If all extensions and spawns are full and a storage exists, energy is still collected but stored in the room storage.
+* If all extensions and spawn are full and no room storage exists, all available containers are used to store the energy. When the containers are full, the harvesters pause.
+
+The harvester creep exists in three variants:  
+### Mini-Harvester
+If the spawn does not have enough energy capacity to spawn a normal harvester or if no harvesters are present in a room, a miniature variant of a harvester is spawned.  
+### Harvester
+The normal harvester creep you know and love.  
+### Energy-Transporter
+For every stationary harvester active in a room, a harvester is replace by a creep with more carry volume and no work parts: the energy transporter
