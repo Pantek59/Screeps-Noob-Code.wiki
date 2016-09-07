@@ -13,7 +13,7 @@ A distributor is also spawned if there is no active terminal transfer but energy
 
 # Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
-* If all extensions and spawns are full and a storage exists, energy is still collected but stored in the room storage.
+* If all extensions and spawns are full and a storage exists, energy is still collected from sources, links and containers and stored in the room storage.
 * If all extensions and spawn are full and no room storage exists, all available containers are used to store the energy. When the containers are full, the harvesters pause.
 
 The harvester creep exists in three variants:  
