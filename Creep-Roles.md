@@ -18,6 +18,9 @@ The normal harvester creep you know and love.
 ### Energy-Transporter
 For every stationary harvester active in a room, a harvester is replace by a creep with more carry volume and no work parts: the energy transporter
 
+# Miner
+The miner creep mines the mineral source of a room as soon as there is an extractor and as long as the room mineral limit has not been reached (see entry `roomMineralLimit` in [Room Memory Entries](Memory-Entries#room)).
+
 # Protector
 The protector creep is spawned to protect an owned room against present hostile creeps. Protectors are also spawned for protection if a [Panic Flag](Flags#panic-flag-automatically-set) is set by a remote harvester in a remote room.
 
