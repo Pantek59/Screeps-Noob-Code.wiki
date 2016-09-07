@@ -8,8 +8,8 @@ Creep used to reserve or claim controllers in remote rooms. see [Claimer Flag](F
 Demolisher creeps are spawned when a [Demolisher Flag](Flags#demolisher) has been set. It dismantles the appointed target(s) and returns the gained energy to its home room.
 
 # Distributor
-Creep is spawned if an active terminal transfer requires minerals or energy to be moved (see entry `terminalTransfer` in [Room Memory Entries](Memory-Entries#room)).
-A distributor is also spawned if there is no active terminal transfer but energy or minerals are present in the terminal (e.g. from incoming transfers).
+A distributor creep is spawned if there is a room storage and if an active terminal transfer requires minerals or energy to be moved (see entry `terminalTransfer` in [Room Memory Entries](Memory-Entries#room)).  
+A distributor is also spawned if there is no active terminal transfer but energy or minerals are present in the terminal (e.g. from incoming transfers). In this case, the creep empties the terminal into the storage
 
 # Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
