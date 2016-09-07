@@ -1,4 +1,4 @@
-## Claimer
+# Claimer
 Creep used to reserve or claim controllers in remote rooms. see [Claimer Flag](Flags#claimer)
 
 ## Harvester
