@@ -43,4 +43,4 @@ At RCL 3 and above a stationary harvester is spawned to harvest an energy source
 Creep spawned to upgrade a room's controller. It harvests energy on its own or collects it from nearby containers, links, or storages.
 
 # Wall Repairer
-This creeps looks for ramparts and walls and repairs them up to 5'000'000 hits. If a room has no walls or ramparts below 5'000'000 hits or not walls and ramparts at all, no wall repairer is spawned.
+This creep looks for ramparts and walls and repairs them up to 5'000'000 hits. If a room has no walls or ramparts below 5'000'000 hits or not walls and ramparts at all, no wall repairer is spawned.
