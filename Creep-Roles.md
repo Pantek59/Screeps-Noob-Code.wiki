@@ -31,7 +31,7 @@ The miner creep mines the mineral source of a room as soon as there is an extrac
 The protector creep is spawned to protect an owned room against present hostile creeps. Protectors are also spawned for protection if a [Panic Flag](Flags#panic-flag-automatically-set) is set by a remote harvester in a remote room.
 
 # Remote Harvester
-Creep used to harvester energy sources in remote rooms. see [Remote Harvester Flag](Flags#remote-harvester)
+Creep used to harvester energy sources in remote rooms (see [Remote Harvester Flag](Flags#remote-harvester)). After returning to home room, the remote harvester drops the energy in the nearest link, container or storage.
 
 # Repairer
 This creep looks for damaged roads or structures (except ramparts and walls) in a room and repairs them. It harvests energy on its own or collects it from nearby containers, links, or storages.
