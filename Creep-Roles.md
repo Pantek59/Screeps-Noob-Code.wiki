@@ -15,7 +15,10 @@ The normal harvester creep you know and love.
 For every stationary harvester active in a room, a harvester is replace by a creep with more carry volume and no work parts: the energy transporter
 
 # Protector
-The protector creep is spawned to protect an owned room against present hostile creeps. Protectors are also spawned for protection if a [panic flag](Flags#panic-flag-automatically-set) is set by a remote harvester in a remote room.
+The protector creep is spawned to protect an owned room against present hostile creeps. Protectors are also spawned for protection if a [Panic Flag](Flags#panic-flag-automatically-set) is set by a remote harvester in a remote room.
+
+# Remote Harvester
+Creep used to harvester energy sources in remote rooms. see [Remote Harvester Flag](Flags#remote-harvester)
 
 # Stationary Harvester
 At RCL 3 and above a stationary harvester is spawned to harvest an energy source and drop the energy in an adjacent container or link. see [Stationary Harvester Flag](Flags#stationary-harvester)
