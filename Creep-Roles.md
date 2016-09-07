@@ -2,7 +2,7 @@
 Creep used to reserve or claim controllers in remote rooms. see [Claimer Flag](Flags#claimer)
 
 # Distributor
-Creep is spawned if an active terminal transfer requires minerals or energy to be moved (see entry `terminalTransfer` in [Room Memory Entries](Memory-Entries#room)
+Creep is spawned if an active terminal transfer requires minerals or energy to be moved (see entry `terminalTransfer` in [Room Memory Entries](Memory-Entries#room)). A distributor is also spawned if there is no active transfer but energy or minerals left in the terminal.
 
 # Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
