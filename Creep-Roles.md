@@ -1,5 +1,11 @@
+# Builder
+A builder creep is spawned if there are unfinished construction sites in a room and used to build those structures. Extensions are given first priority. A builder creep harvests energy on its own or collects it from nearby containers, links, or storages.
+
 # Claimer
 Creep used to reserve or claim controllers in remote rooms. see [Claimer Flag](Flags#claimer)
+
+# Demolisher
+Demolisher creeps are spawned when a [Demolisher Flag](Flags#demolisher) has been set. It dismantles the appointed target(s) and returns the gained energy to its home room.
 
 # Distributor
 Creep is spawned if an active terminal transfer requires minerals or energy to be moved (see entry `terminalTransfer` in [Room Memory Entries](Memory-Entries#room)).
