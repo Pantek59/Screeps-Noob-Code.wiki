@@ -1,5 +1,5 @@
 ## Claimer
-Creep used to reserve or claim controllers in remote rooms.
+Creep used to reserve or claim controllers in remote rooms. see [Claimer Flag](Flags#claimer)
 
 ## Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
