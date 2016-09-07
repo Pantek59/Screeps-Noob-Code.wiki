@@ -24,5 +24,11 @@ The protector creep is spawned to protect an owned room against present hostile 
 # Remote Harvester
 Creep used to harvester energy sources in remote rooms. see [Remote Harvester Flag](Flags#remote-harvester)
 
+# Repairer
+This creep looks for damaged roads or structures (except ramparts and walls) in a room and repairs them. It harvests energy on its own or collects it from nearby containers, links, or storages.
+
 # Stationary Harvester
 At RCL 3 and above a stationary harvester is spawned to harvest an energy source and drop the energy in an adjacent container or link. see [Stationary Harvester Flag](Flags#stationary-harvester)
+
+# Upgrader
+Creep spawned to upgrade a room's controller. It harvests energy on its own or collects it from nearby containers, links, or storages.
