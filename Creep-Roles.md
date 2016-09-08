@@ -9,7 +9,8 @@ Demolisher creeps are spawned when a [Demolisher Flag](Flags#demolisher) has bee
 
 # Distributor
 A distributor creep is spawned if there is a room storage and if an active terminal transfer requires minerals or energy to be moved (see entry `terminalTransfer` in [Room Memory Entries](Memory-Entries#room)).  
-A distributor is also spawned if there is no active terminal transfer but energy or minerals are present in the terminal (e.g. from incoming transfers). In this case, the creep empties the terminal into the room storage.
+A distributor is also spawned if there is no active terminal transfer but energy or minerals are present in the terminal (e.g. from incoming transfers). In this case, the creep empties the terminal into the room storage.  
+In any case the distributor is only spawned if the amount of resources to move is higher than 3000. In all other cases, the [Energy-Transporter](Creep-Roles#energy-transporter) is used to move the materials.
 
 # Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
@@ -22,7 +23,7 @@ If the spawn does not have enough energy capacity to spawn a normal harvester or
 ### Harvester
 The normal harvester creep you know and love.  
 ### Energy-Transporter
-For every stationary harvester active in a room, a harvester is replace by a creep with more carry volume and no work parts: the energy transporter
+For every stationary harvester active in a room, a harvester is replace by a creep with more carry volume and no work parts: the energy transporter. This creep is also used as a surrogate distributor, when the amount of resources to move to/from the terminal is less than 3000.
 
 # Miner
 The miner creep mines the mineral source of a room as soon as there is an extractor and as long as the room mineral limit has not been reached (see entry `roomMineralLimit` in [Room Memory Entries](Memory-Entries#room)).
