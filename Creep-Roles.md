@@ -12,6 +12,9 @@ A distributor creep is spawned if there is a room storage and if an active termi
 A distributor is also spawned if there is no active terminal transfer but energy or minerals are present in the terminal (e.g. from incoming transfers). In this case, the creep empties the terminal into the room storage.  
 In any case the distributor is only spawned if the amount of resources to move is higher than 3000. In all other cases, the [Energy-Transporter](Creep-Roles#energy-transporter) is used to move the materials.
 
+# Energy Haulers
+Energy haulers transport the energy harvested by remote stationary harvesters back to the spawn room (see [Stationary Remote Harvester Flag](Flags#remote-stationary-harvester)). They repair the road outside owned rooms and support the remote stationary harvester when there is not enough energy to be transported back to the room, yet.
+
 # Harvester
 * The harvester is responsible to collect energy from sources and all kinds of containers (containers, storage, links, etc.) in order to fill up the extensions and spawns of the room. Energy in a terminal is only withdrawn if no current terminal transfer is in progress.
 * If all extensions and spawns are full and a storage exists, energy is still collected from sources, links and containers and stored in the room storage.
@@ -33,6 +36,9 @@ The protector creep is spawned to protect an owned room against present hostile 
 
 # Remote Harvester
 Creep used to harvester energy sources in remote rooms (see [Remote Harvester Flag](Flags#remote-harvester)). If there are no reachable active sources in the room, remote harvesters will gather at the [Remote Harvester Flag](Flags#remote-harvester) and wait. After returning to home room, the remote harvester drops the energy in the nearest link, container or storage.
+
+# Remote Stationary Harvester
+Creep used to harvester energy sources in remote rooms (see [Remote Stationary Harvester Flag](Flags#remote-stationary-harvester)). The remote stationary harvester needs a container in range of its designed position. If no container can be found, a new container will be automatically built. Energy is harvested into the container for the energyHaulers to pick it up.
 
 # Repairer
 This creep looks for damaged roads or structures (except ramparts and walls) in a room and repairs them. It harvests energy on its own or collects it from nearby containers, links, or storages.
