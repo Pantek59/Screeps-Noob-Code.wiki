@@ -41,7 +41,7 @@ volume | [#harvesters] | number of remote harvesters planned for this flag
 Field | Value | Comment
 ------------ | ------------- | -------------
 function | `source `| used to mark the room for the remote stationary harvester.
-spawn | [spawn ID] | ID of the spawn used to construct the remote harvester
+spawn | [spawn ID] | ID of the spawn used to construct the stationary remote harvester and the energyHaulers
 volume | [#harvesters] | number of creeps assigned to this flag (remoteStationaryHarvester + energyHaulers)
 
 ### Stationary Harvester
