@@ -1,3 +1,20 @@
+# getRoomMineralLimit
+This function is used to display a room's mineral limit. The mineral limit determines how much of the mineral available at the room's extractor must be stored in storage before the mining operation is paused.  
+`getRoomMineralLimit (roomName)`  
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|String designating the room, e.g. "W18S44"|
+
+# setRoomMineralLimit
+This function is used to set a room's mineral limit. The mineral limit determines how much of the mineral available at the room's extractor must be stored in storage before the mining operation is paused.  
+`setRoomMineralLimit (roomName, limit)` 
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|String designating the room, e.g. "W18S44"|
+|`limit`|integer of the mineral cap, e.g. 250000|
+
 # terminalTransfer
 This function is used to transfer an amount of a resource to a specific room (owned or not). The cheapest combination of terminal transfers is used and the necessary terminal transfer orders for the affected rooms are automatically created. The `transferFlag` determines whether the transfer is actually triggered or not.  
 
