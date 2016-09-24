@@ -35,6 +35,6 @@ This function is used to transfer an amount of a resource from a specific room t
 |-----------|-------|
 |`transferResource`|String designating the resource to transfer, e.g. "O"|
 |`transferAmount`|Amount of resource to transfer, e.g. 500|
-|`targetRoom`|Source room of terminal transfer, e.g. "W18S44"|
+|`sourceRoom`|Source room of terminal transfer, e.g. "W18S44"|
 |`targetRoom`|Target room of terminal transfer, e.g. "W18S44"|
 |`transferFlag`|`false` = calculate, display but don't transfer<br>`true` = calculate, display and transfer<br>`"cost"` = return energy costs|
