@@ -1,5 +1,9 @@
 # Builder
-A builder creep is spawned if there are unfinished construction sites in a room and used to build those structures. Extensions are given first priority. A builder creep harvests energy on its own or collects it from nearby containers, links, or storages.
+A builder creep is spawned if there are unfinished construction sites in a room and used to build those structures. Extensions are given first priority. A builder creep harvests energy on its own or collects it from nearby containers, links, or storages.  
+`Basic Parts: CARRY (50), MOVE (50), WORK (100)`  
+`Basic Size: 200`  
+`Size Limit : 9`  
+`Max Size : 1800`  
 
 # Claimer
 Creep used to reserve or claim controllers in remote rooms. see [Claimer Flag](Flags#claimer)
