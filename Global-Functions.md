@@ -1,19 +1,37 @@
-# getRoomMineralLimit
-This function is used to display a room's mineral limit. The mineral limit determines how much of the mineral available at the room's extractor must be stored in storage before the mining operation is paused.  
-`getRoomMineralLimit (roomName)`  
+# listLabLimits
+The function lists the lab limits of all resources across all rooms. As soon as a resource's level in a room's storage is below its lab limits, the room will try to manufactor more of the resource. This is why only Tier 1 compounds and higher are affected by lab limits.   
+`listLabLimit ()`  
+
+# listMarketLimits
+The function lists the market limits of all resources across all rooms. As soon as a resource's level in a room's storage is beyond its market limits, the surplus minerals are automatically sold on the market, if a reasonable offer is found.   
+`listMiningLimit ()`  
+
+# listMiningLimits
+The function lists the mining limits of all resources across all rooms. Mining will be stopped in a room as soon as the storage contains more of a resource than the resource's mining limit.   
+`listMiningLimit ()`  
+
+# listStorages
+The function lists the content off all storages in the player's room. If no resource is indicated, all available resources are listed. If a resource is given as an argument, only this resource will be listed.   
+`listStorages (displayResource)`
 
 | Variables | Usage |
 |-----------|-------|
-|`roomName`|String designating the room, e.g. "W18S44"|
+|`displayResource`|String designating the resource to list, e.g. "O"|
 
-# setRoomMineralLimit
-This function is used to set a room's mineral limit. The mineral limit determines how much of the mineral available at the room's extractor must be stored in storage before the mining operation is paused.  
-`setRoomMineralLimit (roomName, limit)` 
+# listTerminalLimits
+The function lists the terminal limits of all resources across all rooms. The terminal limit indicates how much of a resource should be permanently stored in a room's terminal.   
+`listTerminalLimit ()`  
+
+# setLimit
+The function is used to set different kinds of limits for all rooms. --> see [listLabLimits](listLabLimits), [listMarketLimits](listMarketLimits), [listMiningLimits](listMiningLimits), [listTerminalLimits](listTerminalLimits)     
+`setLimit (roomName, limitType, resource, limit)`  
 
 | Variables | Usage |
 |-----------|-------|
-|`roomName`|String designating the room, e.g. "W18S44"|
-|`limit`|integer of the mineral cap, e.g. 250000|
+|`roomName`|Name of the room the limit is intended for, e.g. "W13S47"|
+|`limitType`|Type of limit to be set. Valid choises are: "lab", "market", "mining", "terminal"|
+|`resource`|Resource string of the resource to be limited, e.g. "W18S44"|
+|`limit`|The numerical limit to be set, e.g. 3500|
 
 # terminalTransfer
 This function is used to transfer an amount of a resource to a specific room (owned or not). The cheapest combination of terminal transfers is used and the necessary terminal transfer orders for the affected rooms are automatically created. The `transferFlag` determines whether the transfer is actually triggered or not.  
