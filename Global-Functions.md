@@ -4,7 +4,7 @@ The function lists the lab limits of all resources across all rooms. As soon as 
 
 # listMarketLimits
 The function lists the market limits of all resources across all rooms. As soon as a resource's level in a room's storage is beyond its market limits, the surplus minerals are automatically sold on the market, if a reasonable offer is found.   
-`listMiningLimit ()`  
+`listMarketLimit ()`  
 
 # listMiningLimits
 The function lists the mining limits of all resources across all rooms. Mining will be stopped in a room as soon as the storage contains more of a resource than the resource's mining limit.   
