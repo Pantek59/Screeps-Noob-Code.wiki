@@ -13,6 +13,7 @@ function | `demolish `| used to dismantle all object of the room or the object t
 spawn | [spawn ID] | ID of the spawn used to construct the demolisher
 target | `object` / `room` | Either demolish object at flag position or all objects in the room
 volume | #demolishers  | number of demolishers planned
+dropEnergy | [true/false]  | true = energy is not returned to home room but dropped
 
 ### Panic Flag (automatically set)
 This flag is automatically set by remote Harvesters if attacked in a remote room and automatically removed as soon as the danger is over. It triggers the spawning of a protector and consequently the defense of the room.
