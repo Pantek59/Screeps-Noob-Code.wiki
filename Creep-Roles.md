@@ -74,7 +74,7 @@ The protector creep is spawned to protect an owned room against present hostile 
 |`Size Limit : 7`|`Max Size : 1820`|  
 
 # Remote Harvester
-Creep used to harvester energy sources in remote rooms (see [Remote Harvester Flag](Flags#remote-harvester)). If there are no reachable active sources in the room, remote harvesters will gather at the [Remote Harvester Flag](Flags#remote-harvester) and wait. After returning to home room, the remote harvester drops the energy in the nearest link, container or storage. Remote harvester are not as efficient as a remote stationary harvester but they are easier to build on lower room levels.
+Creep used to harvester energy sources in remote rooms (see [Remote Harvester Flag](Flags#remote-harvester)). If there are no reachable active sources in the room, remote harvesters will gather at the [Remote Harvester Flag](Flags#remote-harvester) and wait. After returning to home room, the remote harvester drops the energy in the nearest link, container or storage. Remote harvester are not as efficient as a remote stationary harvester but they are easier to build on lower room levels and well fit for very short distances.
 
 | `Basic Parts: WORK (100), CARRY (50), MOVE (50)` | `Basic Size: 200 (RCL 1)` |  
 |-----------|-------|
