@@ -23,8 +23,9 @@ The function lists the terminal limits of all resources across all rooms. The te
 `listTerminalLimit ()`  
 
 # setLimit
-The function is used to set different kinds of limits for all rooms. --> see [listProductionLimits](listproductionlimits), [listMarketLimits](listmarketLimits), [listStorageLimits](liststorageLimits), [listTerminalLimits](listterminalLimits)     
-`setLimit (roomName, limitType, resource, limit)`  
+The function is used to set different kinds of limits for all rooms. --> see [listProductionLimits](Global-Functions#listproductionlimits), [listMarketLimits](Global-Functions#listmarketlimits), [listStorageLimits](Global-Functions#liststoragelimits), [listTerminalLimits](Global-Functions#listterminallimits)     
+`setLimit (roomName, limitType, resource, limit)`      
+
 
 | Variables | Usage |
 |-----------|-------|
