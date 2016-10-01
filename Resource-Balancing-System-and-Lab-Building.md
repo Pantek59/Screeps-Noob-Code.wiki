@@ -13,10 +13,11 @@ The storage limit defines how much of a resource should be permanently stored in
 The market limits defines the lower threshold for the resource to be sold on the market. As soon as a resource's level in a room's storage is beyond its market limits, the surplus minerals are automatically sold on the market, if a reasonable offer is found.  
 
 ## Example
-1. In this example, the resource will first be stored in terminal, until the terminal contains 5'000 units.
-2. The production of the unit (either by harvesting a mineral or by lab reaction) goes on until 100'000 units are stored in the rooms storage.
-3. From this point on, the room stops to produce the mineral. If other rooms have more of the mineral than their storage limit permits, the resource is transferred here. Were the storage limit below the production limit, the room would never stop production but would transfer the surplus materials to other rooms.
-4. If the room reaches its market limit because other rooms keep transferring in minerals, it starts to look for offers in the market.
+1. In this example, the resource will first be stored in terminal, until the **terminal contains 5'000 units**.
+2. The production of the unit (either by harvesting a mineral or by lab reaction) goes on until **100'000 units** are stored in the rooms **storage**.
+3. From this point on, the room stops to produce the mineral. If other rooms have more of the mineral than their storage limit permits, the resource is transferred here until the **storage contains 120'000 units**. Were the storage limit below the production limit, the room would never stop production but would transfer the surplus materials to other rooms.
+4. If the room's storage goes **past 135'000** (because all other rooms are past their storage limit and keep transferring in minerals) it starts to look for **offers in the market**. Were the market limit below the storage limit, the mineral would be constantly sold.  
+  
 ![](http://www.pantek.org/ResourceLimits.png)
 
 # Lab Building
