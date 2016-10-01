@@ -1,14 +1,14 @@
-# listLabLimits
-The function lists the lab limits of all resources across all rooms. As soon as a resource's level in a room's storage is below its lab limits, the room will try to manufactor more of the resource. This is why only Tier 1 compounds and higher are affected by lab limits.   
-`listLabLimit ()`  
+# listProductionLimits
+The function lists the production limits of all resources across all rooms. As soon as a resource's level in a room's storage is below its production limits, the room will try to manufacture more of the resource. If it is higher, the production is stopped. This limit does not affect RESOURCE_ENERGIE, as energy is always produced.
+`listProductionLimit ()`  
 
 # listMarketLimits
 The function lists the market limits of all resources across all rooms. As soon as a resource's level in a room's storage is beyond its market limits, the surplus minerals are automatically sold on the market, if a reasonable offer is found.   
 `listMarketLimit ()`  
 
-# listMiningLimits
-The function lists the mining limits of all resources across all rooms. Mining will be stopped in a room as soon as the storage contains more of a resource than the resource's mining limit.   
-`listMiningLimit ()`  
+# listStorageLimits
+The function lists the storagelimits of all resources across all rooms. When a resource is over the storage limit, it will be send off to other rooms, where the resource is below the storage limit.   
+`listStorageLimit ()`  
 
 # listStorages
 The function lists the content off all storages in the player's room. If no resource is indicated, all available resources are listed. If a resource is given as an argument, only this resource will be listed.   
