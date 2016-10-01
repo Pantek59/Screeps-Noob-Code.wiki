@@ -30,7 +30,7 @@ The function is used to set different kinds of limits for all rooms. --> see [li
 | Variables | Usage |
 |-----------|-------|
 |`roomName`|Name of the room the limit is intended for, e.g. "W13S47"|
-|`limitType`|Type of limit to be set. Valid choises are: "lab", "market", "mining", "terminal"|
+|`limitType`|Type of limit to be set. Valid choises are: "storage", "market", "production", "terminal"|
 |`resource`|Resource string of the resource to be limited, e.g. "W18S44"|
 |`limit`|The numerical limit to be set, e.g. 3500|
 
