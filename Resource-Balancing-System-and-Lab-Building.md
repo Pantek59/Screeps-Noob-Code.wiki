@@ -12,6 +12,12 @@ The storage limit defines how much of a resource should be permanently stored in
 ## Market Limit  
 The market limits defines the lower threshold for the resource to be sold on the market. As soon as a resource's level in a room's storage is beyond its market limits, the surplus minerals are automatically sold on the market, if a reasonable offer is found.  
 
+## Example
+1. In this example, the resource will first be stored in terminal, until the terminal contains 5'000 units.
+2. The production of the unit (either by harvesting a mineral or by lab reaction) goes on until 100'000 units are stored in the rooms storage.
+3. From this point on, the room stops to produce the mineral. If other rooms have more of the mineral than their storage limit permits, the resource is transferred here. Were the storage limit below the production limit, the room would never stop production but would transfer the surplus materials to other rooms.
+4. If the room reaches its market limit because other rooms keep transferring in minerals, it starts to look for offers in the market.
+![](http://www.pantek.org/ResourceLimits.png)
 
 # Lab Building
 The source code running the scientist creep and the labs themselves requires labs to be built in a certain pattern and two so-called inner labs (marked in red below) have to be defined using a global function which still is to be written. :)
