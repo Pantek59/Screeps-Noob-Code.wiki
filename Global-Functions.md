@@ -1,5 +1,5 @@
 # listProductionLimits
-The function lists the production limits of all resources across all rooms. As soon as a resource's level in a room's storage is below its production limits, the room will try to manufacture more of the resource. If it is higher, the production is stopped. This limit does not affect RESOURCE_ENERGIE, as energy is always produced.
+The function lists the production limits of all resources across all rooms. As soon as a resource's level in a room's storage is below its production limits, the room will try to manufacture more of the resource. If it is higher, the production is stopped. This limit does not affect RESOURCE_ENERGIE, as energy is always produced.  
 `listProductionLimit ()`  
 
 # listMarketLimits
