@@ -7,4 +7,12 @@ The einarr is a mix between an attacker and a healer. He is able to heal himself
 ###Healer
 The healer is the general medic unit, healing nearby friendly creeps and itself.
    
-##Strategies
+#Strategies
+##remoteDrain
+Place the group unit flag at the top, bottom, left or right edge (x = 5 or 45 / y = 5 or 45) of the neighboring room to the room you want to drain of energy.
+
+###Healer
+The healer will remain outside the room and heal all friendly creeps within range 10 of the group unit flag.
+###Attacker
+The attacker will wait near the group unit flag, attack any hostile creeps and wait until full health, then enter the room to be drained. There it makes one step into the room and waits until health is below 30%. Then it leaves the room and returns to group unit flag.
+##Einarr behaves like an attacker, however it tries to heal itself (and only itself) when damaged.
