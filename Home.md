@@ -1,5 +1,9 @@
-#[Creep Roles](Creep-Roles)
-#[Buying & selling resources](Buying-and-selling-resources)
+#Creep Roles
+##[Standard Creep Roles](Creep-Roles)
+##Group Units   
+---
+#[Buying & selling resources](Buying-and-selling-resources)   
+---
 # Viewing and controlling elements
 ##[Flags](Flags)
 ##[Global Functions](Global-Functions)
