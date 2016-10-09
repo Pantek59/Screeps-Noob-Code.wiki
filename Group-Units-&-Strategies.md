@@ -1,4 +1,4 @@
-Group units are organized in units following one Group Unit Flag. This flag contains the roles needed in this unit and the current strategy to be executed. If no strategy flag is set, the standard strategy is executed.   
+Group units are organized in units following one [Group Unit Flag](Flags#group-unit-flag). This flag contains the roles needed in this unit and the current strategy to be executed. If no strategy flag is set, the standard strategy is executed.   
 ##Group Unit Roles
 ###Attacker
 The attacker is the general assault unit, able to deal out damage and sustain some, but unable to heal itself or others.
