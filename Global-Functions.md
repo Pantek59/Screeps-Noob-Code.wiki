@@ -10,10 +10,19 @@ The function lists the content off all storages in the player's room. If no reso
 |-----------|-------|
 |`displayResource`|String designating the resource to list, e.g. "O"|
 
+# produce
+The function is used to start a lab production process in a room. Make sure all necessary components are present in room storage. It is not necessary to have the two components needed to create your target mineral in storage. Enough of lower-tier necessary to produce the components in a first step suffices to start a successful production process. This function sets room.memory.labTarget, which denn uses room.memory.labOrder for the single steps to the final prduct.
+`produce (roomName, amount, resource)`      
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|Name of the room where production should be started, e.g. "W13S47" or "*"|
+|`amount`|The target amount of the production|
+|`resource`|Resource string of the resource to be produced, e.g. "H"|
+
 # setLimit
 The function is used to set different kinds of limits for all rooms. The wildcard "*" can be used to set several rooms or resources at once.
 `setLimit (roomName, limitType, resource, limit)`      
-
 
 | Variables | Usage |
 |-----------|-------|
