@@ -4,7 +4,7 @@ If you want to purchase resources, you can either use an existing sell order in 
 Use the global function `buy(orderID, amount)` to make use of an existing sell order. The nearest room to the selling terminal will keep buying until the indicated amount is reached.  
 
 ## Create a buying order
-So far, buying orders have to be manually created.
+So far, buying orders have to be manually created, using Game.market.createOrder().
 
 # Selling Resources  
 Resources are sold whenever their storage goes beyong the market limit of the respective room. If, however, you want to sell some resources on the spot, you can use existing buying orders or create a sell order yourself.  
