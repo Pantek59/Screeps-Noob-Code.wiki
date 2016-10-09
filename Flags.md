@@ -15,6 +15,16 @@ target | `object` / `room` | Either demolish object at flag position or all obje
 volume | #demolishers  | number of demolishers planned
 dropEnergy | [true/false]  | true = energy is not returned to home room but dropped
 
+### Group Unit Flag
+Field | Value | Comment
+------------ | ------------- | -------------
+function | `unitGroup` | The placement of the flag depends on the [strategy](Group-Units-&-Strategies#strategies) chosen.
+spawn | [spawn ID] | ID of the spawn expected to construct all unit of this group
+strategy | [strategy] | String indicating strategy to be executed
+attacker | [#] | Number of attackers in this group
+einarr | [#] | Number of einarrs in this group
+healer | [#] | Number of healers in this group
+
 ### Panic Flag (automatically set)
 This flag is automatically set by remote Harvesters if attacked in a remote room and automatically removed as soon as the danger is over. It triggers the spawning of a protector and consequently the defense of the room.
 
