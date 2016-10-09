@@ -1,4 +1,4 @@
-# listLimits (limitType)
+# listLimits
 The function lists the indicated limit of all resources across all rooms.
 `listLimits (limitType)`  
 
