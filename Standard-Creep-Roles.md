@@ -7,7 +7,7 @@ A builder creep is spawned if there are unfinished construction sites in a room 
 
 
 # Big Claimer
-Creep used to reserve or claim controllers in remote rooms. Contrary to the claimer creep, the bigClaimer is able to attack controllers see [Claimer Attack Flag](Flags#bigClaimer)
+Creep used to reserve or claim controllers in remote rooms. Contrary to the claimer creep, the bigClaimer is able to attack controllers see [Claimer Attack Flag](Flags#claimer-attack)
 
 | `Basic Parts: 5x CLAIM (600), 5x MOVE (50)` | `Basic Size: 3250 (RCL 7)` |  
 |-----------|-------|
