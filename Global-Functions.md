@@ -1,6 +1,19 @@
+# activeLabs
+This function lists all active labs across all rooms and their current activity.  
+`activeLabs ()`  
+
+# activeTerminals
+This function lists all active terminals across all rooms and their current activity.  
+`activeTerminals ()`  
+
 # listLimits
-The function lists the indicated limit of all resources across all rooms.
+The function lists the indicated limit of all resources across all rooms.  
 `listLimits (limitType)`  
+
+
+| Variables | Usage |
+|-----------|-------|
+|`limitType`|String designating the limit type. Valid strings are `production`, `market`, `storage`, and `terminal`.|
 
 # listStorages
 The function lists the content off all storages in the player's room. If no resource is indicated, all available resources are listed. If a resource is given as an argument, only this resource will be listed.   
