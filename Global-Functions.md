@@ -6,6 +6,30 @@ This function lists all active labs across all rooms and their current activity.
 This function lists all active terminals across all rooms and their current activity.  
 `activeTerminals ()`  
 
+# addBoostLab
+The function marks an exisiting lab in a room as boost lab. It will not me used for reaction anymore, but will instead be filled with energy and used to boost creeps.  
+`addBoostLab (roomName, labID)`  
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|String designating the room |
+|`labID`|String designating the id of the affected lab |
+
+
+# delBoostLab
+The function removes a lab from the list of boost labs. The energy will be removed and it will be used for reactions again.  
+`delBoostLab (roomName, entryNr)`  
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|String designating the room |
+|`entryNr`|int designating the lab affected. Use `listBoostLabs()` to receive a list of entries. |
+
+# listBoostLabs
+This function lists all boost labs across all rooms.  
+`listBoostLabs ()`  
+
+
 # listLimits
 The function lists the indicated limit of all resources across all rooms.  
 `listLimits (limitType)`  
