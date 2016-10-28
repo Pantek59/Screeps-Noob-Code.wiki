@@ -6,6 +6,18 @@ This function lists all active labs across all rooms and their current activity.
 This function lists all active terminals across all rooms and their current activity.  
 `activeTerminals ()`  
 
+# addBoost
+The function adds a boost job to a room. The indicated volume of creeps will be boosted with the indicated mineral. Make sure there is a boostLab defined for the room in question.
+`addBoost (roomName, role, mineralType, volume)`  
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|String designating the room |
+|`role`|String designating type of creep to be boosted |
+|`mineralType`|String designating resource that should be use to boost creeps |
+|`volume`|int designating number of creeps to be boosted|
+
+
 # addBoostLab
 The function marks an exisiting lab in a room as boost lab. It will not me used for reaction anymore, but will instead be filled with energy and used to boost creeps.  
 `addBoostLab (roomName, labID)`  
@@ -16,6 +28,16 @@ The function marks an exisiting lab in a room as boost lab. It will not me used 
 |`labID`|String designating the id of the affected lab |
 
 
+# delBoost
+The function removes a boost from a room's boost list.  
+`delBoostLab (roomName, entryNr)`  
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|String designating the room |
+|`entryNr`|int designating the lab affected. Use `listBoost()` to receive a list of entries. |  
+
+
 # delBoostLab
 The function removes a lab from the list of boost labs. The energy will be removed and it will be used for reactions again.  
 `delBoostLab (roomName, entryNr)`  
@@ -24,6 +46,14 @@ The function removes a lab from the list of boost labs. The energy will be remov
 |-----------|-------|
 |`roomName`|String designating the room |
 |`entryNr`|int designating the lab affected. Use `listBoostLabs()` to receive a list of entries. |
+
+# listBoost
+This function lists all boost entries of the room indicated.
+`listBoost (roomName)`  
+
+| Variables | Usage |
+|-----------|-------|
+|`roomName`|String designating the room|
 
 # listBoostLabs
 This function lists all boost labs across all rooms.  
