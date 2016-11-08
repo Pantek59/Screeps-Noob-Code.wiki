@@ -63,6 +63,13 @@ function | `haulEnergy`| used to mark the room for the remote stationary harvest
 spawn | [spawn ID] | ID of the spawn used to construct the stationary remote harvester and the energyHaulers
 volume | [#harvesters] | number of creeps assigned to this flag (remoteStationaryHarvester + energyHaulers)
 
+### Source Keeper Room Harvester
+Field | Value | Comment
+------------ | ------------- | -------------
+function | `SKHarvest`| used to mark the room for the remote harvester.
+spawn | [spawn ID] | ID of the spawn used to construct the remote harvester
+volume | [#harvesters] | number of creeps assigned to this flag (SKHarvesters + SKHaulers)
+
 ### Stationary Harvester
 Field | Value | Comment
 ------------ | ------------- | -------------
