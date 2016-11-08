@@ -27,5 +27,8 @@ The einarr behaves like an attacker, however it tries to heal itself and others 
 ##Healer
 A healer approaches the flag until range 5. Then it starts to heal any damaged friendly creep within range 5 of the flag.
 
+##Strategy `skr`
+Use for keeping the source keeper room safe during harvesting. The flag can be positioned wherever in the room.
+
 ##Standard strategy
 All creeps remains within 5 range of the flag. They attack all enemy creeps and heal all friendly ones.
