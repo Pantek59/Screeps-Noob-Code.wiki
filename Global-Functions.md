@@ -53,7 +53,7 @@ This function lists all boost entries of the room indicated.
 
 | Variables | Usage |
 |-----------|-------|
-|`roomName`|String designating the room|
+|`roomName`|String designating the room. Use "*" to list all rooms with a boost list|
 
 # listBoostLabs
 This function lists all boost labs across all rooms.  
